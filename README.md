@@ -39,29 +39,9 @@ If you have an opportunity or want to build something together, feel free to rea
 - Docker  
 - Jupyter, VS Code  
 
----
-
-## 🚧 Projects I’m Proud Of  
-- 🌟 Agentic Startup Project: AI-Powered Startup Team Simulation 
-- ✨ RAG-Based AI Knowledge System
-- 🤖 Drift-Aware AI Retraining Pipeline  
-- 🧮 Credit Card Fraud Detection using PCA features  
-- 🔍 Auto-Research Agent – Autonomous Web-based Research Tool  
-- 🎭 Fake Face Detection using CNN  
-
----
-
 ## 🚧 Publushed Papers
 - 🛰 Satellite Image Segmentation using DeepLabV3+  
 - 💬 Mental Health Sentiment Analysis Chatbot (RoBERTa-based)
-
----
-
-## 📈 Current Focus  
-- Building advanced RAG pipelines for PDFs, images, audio & video  
-- Exploring Vision Transformers on satellite datasets  
-- Strengthening DSA + MERN daily  
-- Preparing for AI/ML internships & real-world projects
 
 ---
 
